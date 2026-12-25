@@ -86,7 +86,7 @@ pub fn read_input(help: &str) -> io::Result<Config> {
             Some(arg) => {
                 let mut stderr = stderr().lock();
                 || -> Result<(), io::Error> {
-                    stderr.write(b"Error: Extra arg: ")?;
+                    stderr.write_all(b"Error: Extra arg: ")?;
                     stderr.write_all(arg.as_encoded_bytes())?;
                     writeln!(stderr)?;
                     Ok(())

@@ -1,4 +1,5 @@
 #![doc = include_str!("../README.md")]
+#![allow(clippy::doc_overindented_list_items)]
 
 #[cfg(feature = "cli-utils")]
 pub mod cli_utils;
